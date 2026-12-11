@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# keys and endpoints: only the examples are tracked
+configs/*
+!configs/*.example
+
+# trial folders, gateway state, data and generated tables
+runs/
+data/
+analysis/report/out/

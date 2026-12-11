@@ -1,0 +1,3 @@
+# Copy to configs/luna.yaml and fill in the key of the model endpoint. git ignores the real file.
+# The scripts read one line of the form `api_key: VALUE`; leave the value unquoted.
+api_key: YOUR-MODEL-ENDPOINT-KEY
